@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .containor{
+            border: solid black 3px;
+            display: flex;
+            flex-direction: row;
+        }
+        .box1{
+            border: solid black 3px;
+            width: 300px;
+        }
+        .box2{
+            border: solid black 3px;
+            width: 300px;
+        }
+        @media (min-width : 500px) {
+            .containor{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="containor">
+        <div class="box1">
+            <p> TEXT1</p>
+            <p> TEXT2</p>
+        </div>
+        <div class="box2"> TEXT3</div>
+    </div>
+</body>
+</html>

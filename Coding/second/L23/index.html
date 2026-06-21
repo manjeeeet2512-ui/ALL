@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Ka Gyan</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+            box-sizing: border-box;
+        }
+        .containor{
+            width: 100vw;
+            height: 100vh;
+            background-color: beige;
+            border: solid black 5px;
+        }
+        .box{
+            width: 350px;
+            height: 80px;
+            border: solid black 1px;
+            background-color: blue;
+            border-radius: 10px;
+            margin: 10px;
+            position: relative;
+            animation-name: rightMovement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+            animation-direction: alternate;
+        }
+        @keyframes rightMovement {
+            from{
+                top: 0;
+                left: 0;
+            }
+            to{
+                top: 0;
+                left: 1200px;
+            }
+        }
+        .box1{
+            width: 350px;
+            height: 80px;
+            border: solid black 1px;
+            background-color: rgb(168, 193, 31);
+            border-radius: 10px;
+            margin: 10px;
+            position: relative;
+            animation: 5s linear 1s infinite alternate none running leftMovement;
+        }
+        @keyframes leftMovement {
+            from{
+                top: 800px;
+                left: 0;
+            }
+            to{
+                top: 800px;
+                left: 1200px;
+            }
+        }
+        .circle{
+            width: 100px;
+            height: 100px;
+            border: solid black 1px;
+            background-color: rgb(168, 193, 31);
+            border-radius: 50px;
+            margin: 10px;
+            position: relative;
+            top: 30%;
+            left: 30%;
+            animation: 5s linear 1s infinite alternate none running circleMovement;
+        }
+         @keyframes circleMovement {
+                0%{
+                    top: 1%;
+                    left: 5%;
+                }
+                30%{
+                    top: 5%;
+                    left: 90%;
+                }
+                60%{
+                    top: 90%;
+                    left: 10%;
+                }
+                100%{
+                    top: 95%;
+                    left: 90%;
+                }
+            }
+    </style>
+</head>
+<body>
+    <div class="containor">
+        <div class="box"></div>
+        <div class="box1"></div>
+        <div class="circle"></div>
+    </div>
+</body>
+</html>

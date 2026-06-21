@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border: solid green 3px;
+            background-color: aqua; 
+        }
+        @media (max-width:500px) {
+            .box{
+                background-color: yellow;
+            }
+            
+        }
+        .containor{
+            border: solid black 2px;
+            display: flex;
+            flex-direction: row;
+        }
+        .box1{
+            border: solid black 2px;
+            background-color: aqua;
+            height: 300px;
+            width: 300px;
+        }
+        .box2{
+            border: solid black 2px;
+            background-color: red;
+            height: 300px;
+            width: 300px;
+        }
+        .box3{
+            border: solid black 2px;
+            background-color: green;
+            height: 300px;
+            width: 300px;
+        }
+        .box4{
+            border: solid black 2px;
+            background-color: blue;
+            height: 300px;
+            width: 300px;
+        }
+        @media (min-width:400px) {
+            .containor{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">A</div>
+    <div class="containor">
+        <div class="box1">A</div>
+        <div class="box2">B</div>
+        <div class="box3">C</div>
+        <div class="box4">D</div>
+    </div>
+</body>
+</html>
